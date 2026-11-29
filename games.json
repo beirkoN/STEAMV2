@@ -6,6 +6,6 @@
     "author": "You",
     "description": "3D шутер на C++ / Raylib с ботами, скинами, рангами и мультиплеером.",
     "exe": "csgo.exe",
-    "url": "https://github.com"
+    "url": "https://github.com/beirkoN/STEAMV2/releases/download/csgo/csgo.zip"
   }
 ]
