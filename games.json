@@ -5,7 +5,7 @@
     "version": "1.0",
     "author": "You",
     "description": "3D шутер на C++ / Raylib с ботами, скинами, рангами и мультиплеером.",
-    "exe": "csgo.exe",
+    "exe": "game.exe",
     "url": "https://github.com/beirkoN/STEAMV2/releases/download/csgo/csgo.zip"
   }
 ]
